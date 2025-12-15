@@ -18,8 +18,8 @@ class AdminSeeder extends Seeder
     {
         User::create([
             'name' => 'HIC Cashier',
-            'email' => 'hic_registrar@yahoo.com',
-            'password' => Hash::make('password')
+            'email' => config('app.admin_email'),
+            'password' => Hash::make(config('app.admin_password'))
         ]);
     }
 }

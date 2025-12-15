@@ -212,4 +212,7 @@ return [
         // 'ExampleClass' => App\Example\ExampleClass::class,
     ])->toArray(),
 
+    'admin_password' => env('APP_ADMIN_PASSWORD', 'password'),
+    'admin_email' => env('APP_ADMIN_EMAIL'),
+
 ];
