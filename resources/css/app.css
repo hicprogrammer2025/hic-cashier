@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700&display=swap');
+@import url('datatables.net-dt');
+@import url('datatables.net-buttons-dt');
+@import url('datatables.net-fixedcolumns-dt');
+@import url('datatables.net-responsive-dt');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+/* Apply styles */
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+div.dt-container {
+    margin: 0 auto;
+    width: 90%;
+}
